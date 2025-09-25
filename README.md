@@ -14,17 +14,17 @@ The goal is to answer **15 key analytical questions** such as:
 
 ## 🗂️ Project Files
 - **data/** → Contains sample CSV files (partial datasets for demo)
-- **election_analysis.sql** → Contains SQL queries for all 15 questions
+- **indian_election_2024.sql** → Contains SQL queries for all 15 questions
 - **README.md** → Project documentation
 
 ## 🏆 Skills Demonstrated
-- SQL Joins (INNER, LEFT)
+- Advanced SQL queries with multiple JOINs
+- Subqueries, CTEs, and window functions
 - Aggregations (SUM, COUNT, AVG)
 - Grouping & Ordering
-- Subqueries & CTEs
-- Creating calculated fields (CASE WHEN)
+- ALTER TABLE and UPDATE statements for data enrichment
 - Data exploration & analytics mindset
-- Git & GitHub for project version control
+- Business intelligence for political analytics and performance metrics
 
 
 ---
@@ -51,7 +51,10 @@ The goal is to answer **15 key analytical questions** such as:
 ## 🛠️ Tools Used
 - “SQL Server Management Studio (SSMS)  
 
- 
+ ## Key Insights:
+- NDA won the majority nationally; I.N.D.I.A. performed strongly in West Bengal and Kerala.
+- EVM votes dominated (>98%) and BJP led in top constituencies with highest votes.
+- Several constituencies had very close margins, highlighting competitive contests.
 
  
 
