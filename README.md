@@ -14,7 +14,7 @@ The goal is to answer **15 key analytical questions** such as:
 
 ## 🗂️ Project Files
 - **data/** → Contains sample CSV files (partial datasets for demo)
-- **indian_election_2024.sql** → Contains SQL queries for all 15 questions
+- **indian_general_election.sql** → Contains SQL queries for all 15 questions
 - **README.md** → Project documentation
 
 ## 🏆 Skills Demonstrated
