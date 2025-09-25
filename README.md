@@ -1,4 +1,4 @@
-# 🇮🇳 Indian General Elections 2024 - SQL Analysis
+#   Indian General Elections 2024 - SQL Analysis
 
 ## 📊 Project Overview
 This project analyzes the **Indian General Election 2024 results** using SQL queries.  
